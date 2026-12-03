@@ -40,7 +40,7 @@ static CURLcode test_lib3104(const char *URL)
   easy_setopt(curl, CURLOPT_VERBOSE, 1L);
   easy_setopt(curl, CURLOPT_HEADER, 1L);
   easy_setopt(curl, CURLOPT_PROXY, URL);
-  easy_setopt(curl, CURLOPT_URL, "http://example.com/");
+  easy_setopt(curl, CURLOPT_URL, "https://example.com/");
 
   easy_setopt(curl, CURLOPT_COOKIEFILE, "");
 
